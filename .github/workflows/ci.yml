@@ -66,7 +66,7 @@ jobs:
         # 目前只覆盖 lib/contract/（见 jsconfig.json 的 include）。
         # 存量代码没有 JSDoc，全量纳入会一次报出上百个错，把检查变成噪音。
         # v0.4.0 起每新增一个模块就纳入一个目录。
-        run: npm run typecheck"
+        run: npm run typecheck
 
       - name: 测试
         run: npm test
